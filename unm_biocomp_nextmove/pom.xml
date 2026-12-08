@@ -36,11 +36,12 @@
       <version>4.2</version>
     </dependency>
 
-    <dependency>
+    <!-- dependency>
       <groupId>unmbiocomputing</groupId>
       <artifactId>unm_biocomp_depict</artifactId>
       <version>0.0.1-SNAPSHOT</version>
-    </dependency>
+    </dependency -->
+
     <dependency>
       <groupId>unmbiocomputing</groupId>
       <artifactId>unm_biocomp_util</artifactId>
